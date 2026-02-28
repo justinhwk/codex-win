@@ -1,0 +1,5 @@
+com\pim\common\exception\ErrorCode.class
+com\pim\common\result\PageResult.class
+com\pim\common\exception\BizException.class
+com\pim\common\exception\GlobalExceptionHandler.class
+com\pim\common\result\Result.class

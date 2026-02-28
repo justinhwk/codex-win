@@ -1,5 +1,6 @@
 package com.pim.common.result;
 
+import com.pim.common.exception.ErrorCode;
 import lombok.Data;
 import java.io.Serializable;
 
@@ -33,5 +34,9 @@ public class Result<T> implements Serializable {
 
     public static <T> Result<T> error(String message) {
         return error(500, message);
+    }
+
+    public static <T> Result<T> error(ErrorCode errorCode) {
+        return error(errorCode.getCode(), errorCode.getMessage());
     }
 }
